@@ -845,85 +845,106 @@
         </div>
 
         <div class="sub-h">Personal projects</div>
-
-        <!-- ═══ BETGO ═══ -->
-        <article class="proj" id="betgo">
+        <!-- ═══ JELALU JILBAB TAILORING ═══ -->
+        <article class="proj" id="jilalu">
           <div class="proj-top">
             <div>
-              <span class="badge">Personal project · Property marketplace</span>
-              <h3>BetGo: Property Listing Platform</h3>
-              <p class="sum">A marketplace for Addis Ababa where owners and agents post homes, offices, land and
-                commercial space for rent or sale, and renters and buyers search, filter, save and message them for
-                free. Owners pay per listing or with a monthly subscription, using local Ethiopian payment methods or
-                cards.</p>
+              <span class="badge">Personal project · Business management</span>
+              <h3>Jelalu Jilbab Tailoring Management System</h3>
+              <p class="sum">A website and admin panel for a tailoring shop in Worabe, Ethiopia. The public site shows
+                designs, services and ready-to-buy items. Behind the login, the owner records sewing orders with
+                delivery dates, status, advance and full payments, tracks shop expenses, posts new designs and manages
+                the shop's images, all from a phone or a desktop.</p>
             </div>
             <div class="cta">
-              <a class="btn" href="https://youtu.be/5PzeOwGCSTw" target="_blank" rel="noopener noreferrer">▶ Watch on
-                YouTube</a>
+              <a class="btn" href="https://jilalu-trailoring.onrender.com/" target="_blank"
+                rel="noopener noreferrer">Live demo ↗</a>
             </div>
           </div>
 
           <div class="tags">
-            <span>Laravel</span><span>Blade</span><span>Tailwind CSS</span><span>MySQL</span><span>Laravel
-              Reverb</span><span>Chapa</span><span>Stripe</span><span>Google OAuth</span><span>Vite</span>
-          </div>
-
-          <div class="vid" data-yt="5PzeOwGCSTw">
-            <button type="button" aria-label="Play the BetGo walkthrough video"
-              style="background-image:url(https://i.ytimg.com/vi/5PzeOwGCSTw/hqdefault.jpg)"><span class="play"
-                aria-hidden="true">▶</span></button>
+            <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML / CSS</span><span>Mobile-first
+              UI</span><span>Render</span>
           </div>
 
           <div class="notes">
             <div class="box">
-              <h4>How it works</h4>
+              <h4>The problem it solves</h4>
               <ul>
-                <li>Owners and agents sign up, then are verified with a national ID and TIN</li>
-                <li>Each listing is reviewed by an admin, who approves it or rejects it with a reason</li>
-                <li>Renters and buyers browse, filter, save listings and message owners for free</li>
-                <li>Owners buy a single listing or a monthly plan to publish</li>
+                <li>Orders, measurements and delivery dates written in notebooks</li>
+                <li>Unclear balances: who paid an advance and who still owes</li>
+                <li>Shop spending (fabric, thread, rent, transport) never added up</li>
+                <li>No online place to show designs or sell ready-made items</li>
               </ul>
             </div>
             <div class="box">
               <h4>What I built</h4>
               <ul>
-                <li>Role-based access for users, owners, agents and admins</li>
-                <li>Moderation pipeline with resubmission and in-app notifications at each decision</li>
-                <li>Real-time messaging between users and owners or agents with Laravel Reverb</li>
-                <li>Chapa payments (telebirr, CBE Birr, Dashen Bank) and Stripe cards with automatic renewal and
-                  cancellation</li>
-                <li>Plan and entitlement model with stacking: listings use the plan that expires first</li>
-                <li>Dynamic pricing page, Google sign-in, saved listings, and SEO-ready content pages</li>
+                <li>Order tracking with multiple items, measurements in cm, delivery date and status</li>
+                <li>Advance, balance and full-payment tracking with a payment progress bar</li>
+                <li>Expense records by category with filters, monthly totals and cancel-with-reason</li>
+                <li>Dashboard with income vs expenses, orders by status and money still owed</li>
+                <li>Design gallery and a ready-to-buy flow with bank-transfer screenshot upload</li>
+                <li>Customers, payments, design orders, reports and a media manager</li>
               </ul>
             </div>
           </div>
 
-          <div class="g-title">Screens</div>
+          <div class="box demo" id="jilalu-demo" hidden style="margin-bottom:30px">
+            <h4>Try the admin panel</h4>
+            <p>Sign in at the Login link on the site with this demo account (sample data only).</p>
+            <div class="cred"><span>Username <code id="jilalu-user"></code></span><button type="button"
+                data-copy="jilalu-user">Copy</button></div>
+            <div class="cred"><span>Password <code id="jilalu-pass"></code></span><button type="button"
+                data-copy="jilalu-pass">Copy</button></div>
+            <p class="wake">The demo is hosted on a free plan, so the first load can take up to a minute to wake up.</p>
+          </div>
+
+          <div class="g-title">Admin panel (desktop)</div>
           <div class="shots">
-            <figure><button type="button"><img loading="lazy" src="images/betgo-browse.webp"
-                  alt="BetGo browse page with filters and verified listings"></button>
-              <figcaption><b>Browse properties</b>Filter by rent or sale, property type, bedrooms and price. Cards show
-                a verified badge and the price.</figcaption>
+            <figure><button type="button"><img loading="lazy" src="images/jilalu-orders.webp"
+                  alt="Jelalu admin orders list with status, delivery date, total and balance"></button>
+              <figcaption><b>Orders</b>Every sewing order with its delivery date, status, total, advance and remaining
+                balance, plus delivered, edit and cancel actions.</figcaption>
             </figure>
-            <figure><button type="button"><img loading="lazy" src="images/betgo-owner.webp"
-                  alt="BetGo owner dashboard with listing counts and credits"></button>
-              <figcaption><b>Owner dashboard</b>Listing counts, recently added properties, listing credits left,
-                uploaded media and inquiries.</figcaption>
+            <figure><button type="button"><img loading="lazy" src="images/jilalu-expenses.webp"
+                  alt="Jelalu admin expenses page with totals and category filters"></button>
+              <figcaption><b>Expenses</b>Shop spending by category (fabric, thread, transport, rent), with monthly
+                totals, search and filters.</figcaption>
             </figure>
-            <figure><button type="button"><img loading="lazy" src="images/betgo-pricing.webp"
-                  alt="BetGo pricing page with one-time and monthly plans"></button>
-              <figcaption><b>Plans and billing</b>Single listing and monthly plans, the owner's active plan and
-                remaining listing credits.</figcaption>
+          </div>
+
+          <div class="g-title">Phone screens</div>
+          <div class="phones six">
+            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-dashboard.webp"
+                  alt="Mobile dashboard with welcome banner and summary cards"></button>
+              <figcaption><b>Dashboard</b>Orders due this week, money still to collect, income and balances.
+              </figcaption>
             </figure>
-            <figure><button type="button"><img loading="lazy" src="images/betgo-admin.webp"
-                  alt="BetGo admin dashboard with revenue, users and listings"></button>
-              <figcaption><b>Admin dashboard</b>Revenue, new users and new listings, with an attention panel for
-                payments stuck pending.</figcaption>
+            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-chart.webp"
+                  alt="Mobile income versus expenses chart"></button>
+              <figcaption><b>Income vs expenses</b>Six-month trend and net profit, with orders by status.</figcaption>
+            </figure>
+            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-orders.webp"
+                  alt="Mobile orders list with payment progress"></button>
+              <figcaption><b>Orders</b>Order cards with delivery countdown and a payment progress bar.</figcaption>
+            </figure>
+            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-new-order.webp"
+                  alt="Mobile new order form with measurements"></button>
+              <figcaption><b>New order</b>Multi-item form with measurements in cm and live total, advance and remaining
+                balance.</figcaption>
+            </figure>
+            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-expenses.webp"
+                  alt="Mobile expenses page"></button>
+              <figcaption><b>Expenses</b>Spending totals and category filters on a phone.</figcaption>
+            </figure>
+            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-site.webp"
+                  alt="Public tailoring website on a phone"></button>
+              <figcaption><b>Public website</b>Customer-facing site with design categories and a WhatsApp button.
+              </figcaption>
             </figure>
           </div>
         </article>
-
-
         <!-- ═══ MEREB MARKET ═══ -->
         <article class="proj" id="mereb">
           <div class="proj-top">
@@ -1110,107 +1131,87 @@
               limiting</span><span>Deployed with Docker on Render</span>
           </div>
         </article>
-
-        <!-- ═══ JELALU JILBAB TAILORING ═══ -->
-        <article class="proj" id="jilalu">
+        <!-- ═══ BETGO ═══ -->
+        <article class="proj" id="betgo">
           <div class="proj-top">
             <div>
-              <span class="badge">Personal project · Business management</span>
-              <h3>Jelalu Jilbab Tailoring Management System</h3>
-              <p class="sum">A website and admin panel for a tailoring shop in Worabe, Ethiopia. The public site shows
-                designs, services and ready-to-buy items. Behind the login, the owner records sewing orders with
-                delivery dates, status, advance and full payments, tracks shop expenses, posts new designs and manages
-                the shop's images, all from a phone or a desktop.</p>
+              <span class="badge">Personal project · Property marketplace</span>
+              <h3>BetGo: Property Listing Platform</h3>
+              <p class="sum">A marketplace for Addis Ababa where owners and agents post homes, offices, land and
+                commercial space for rent or sale, and renters and buyers search, filter, save and message them for
+                free. Owners pay per listing or with a monthly subscription, using local Ethiopian payment methods or
+                cards.</p>
             </div>
             <div class="cta">
-              <a class="btn" href="https://jilalu-trailoring.onrender.com/" target="_blank"
-                rel="noopener noreferrer">Live demo ↗</a>
+              <a class="btn" href="https://youtu.be/5PzeOwGCSTw" target="_blank" rel="noopener noreferrer">▶ Watch on
+                YouTube</a>
             </div>
           </div>
 
           <div class="tags">
-            <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML / CSS</span><span>Mobile-first
-              UI</span><span>Render</span>
+            <span>Laravel</span><span>Blade</span><span>Tailwind CSS</span><span>MySQL</span><span>Laravel
+              Reverb</span><span>Chapa</span><span>Stripe</span><span>Google OAuth</span><span>Vite</span>
+          </div>
+
+          <div class="vid" data-yt="5PzeOwGCSTw">
+            <button type="button" aria-label="Play the BetGo walkthrough video"
+              style="background-image:url(https://i.ytimg.com/vi/5PzeOwGCSTw/hqdefault.jpg)"><span class="play"
+                aria-hidden="true">▶</span></button>
           </div>
 
           <div class="notes">
             <div class="box">
-              <h4>The problem it solves</h4>
+              <h4>How it works</h4>
               <ul>
-                <li>Orders, measurements and delivery dates written in notebooks</li>
-                <li>Unclear balances: who paid an advance and who still owes</li>
-                <li>Shop spending (fabric, thread, rent, transport) never added up</li>
-                <li>No online place to show designs or sell ready-made items</li>
+                <li>Owners and agents sign up, then are verified with a national ID and TIN</li>
+                <li>Each listing is reviewed by an admin, who approves it or rejects it with a reason</li>
+                <li>Renters and buyers browse, filter, save listings and message owners for free</li>
+                <li>Owners buy a single listing or a monthly plan to publish</li>
               </ul>
             </div>
             <div class="box">
               <h4>What I built</h4>
               <ul>
-                <li>Order tracking with multiple items, measurements in cm, delivery date and status</li>
-                <li>Advance, balance and full-payment tracking with a payment progress bar</li>
-                <li>Expense records by category with filters, monthly totals and cancel-with-reason</li>
-                <li>Dashboard with income vs expenses, orders by status and money still owed</li>
-                <li>Design gallery and a ready-to-buy flow with bank-transfer screenshot upload</li>
-                <li>Customers, payments, design orders, reports and a media manager</li>
+                <li>Role-based access for users, owners, agents and admins</li>
+                <li>Moderation pipeline with resubmission and in-app notifications at each decision</li>
+                <li>Real-time messaging between users and owners or agents with Laravel Reverb</li>
+                <li>Chapa payments (telebirr, CBE Birr, Dashen Bank) and Stripe cards with automatic renewal and
+                  cancellation</li>
+                <li>Plan and entitlement model with stacking: listings use the plan that expires first</li>
+                <li>Dynamic pricing page, Google sign-in, saved listings, and SEO-ready content pages</li>
               </ul>
             </div>
           </div>
 
-          <div class="box demo" id="jilalu-demo" hidden style="margin-bottom:30px">
-            <h4>Try the admin panel</h4>
-            <p>Sign in at the Login link on the site with this demo account (sample data only).</p>
-            <div class="cred"><span>Username <code id="jilalu-user"></code></span><button type="button"
-                data-copy="jilalu-user">Copy</button></div>
-            <div class="cred"><span>Password <code id="jilalu-pass"></code></span><button type="button"
-                data-copy="jilalu-pass">Copy</button></div>
-            <p class="wake">The demo is hosted on a free plan, so the first load can take up to a minute to wake up.</p>
-          </div>
-
-          <div class="g-title">Admin panel (desktop)</div>
+          <div class="g-title">Screens</div>
           <div class="shots">
-            <figure><button type="button"><img loading="lazy" src="images/jilalu-orders.webp"
-                  alt="Jelalu admin orders list with status, delivery date, total and balance"></button>
-              <figcaption><b>Orders</b>Every sewing order with its delivery date, status, total, advance and remaining
-                balance, plus delivered, edit and cancel actions.</figcaption>
+            <figure><button type="button"><img loading="lazy" src="images/betgo-browse.webp"
+                  alt="BetGo browse page with filters and verified listings"></button>
+              <figcaption><b>Browse properties</b>Filter by rent or sale, property type, bedrooms and price. Cards show
+                a verified badge and the price.</figcaption>
             </figure>
-            <figure><button type="button"><img loading="lazy" src="images/jilalu-expenses.webp"
-                  alt="Jelalu admin expenses page with totals and category filters"></button>
-              <figcaption><b>Expenses</b>Shop spending by category (fabric, thread, transport, rent), with monthly
-                totals, search and filters.</figcaption>
+            <figure><button type="button"><img loading="lazy" src="images/betgo-owner.webp"
+                  alt="BetGo owner dashboard with listing counts and credits"></button>
+              <figcaption><b>Owner dashboard</b>Listing counts, recently added properties, listing credits left,
+                uploaded media and inquiries.</figcaption>
             </figure>
-          </div>
-
-          <div class="g-title">Phone screens</div>
-          <div class="phones six">
-            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-dashboard.webp"
-                  alt="Mobile dashboard with welcome banner and summary cards"></button>
-              <figcaption><b>Dashboard</b>Orders due this week, money still to collect, income and balances.
-              </figcaption>
+            <figure><button type="button"><img loading="lazy" src="images/betgo-pricing.webp"
+                  alt="BetGo pricing page with one-time and monthly plans"></button>
+              <figcaption><b>Plans and billing</b>Single listing and monthly plans, the owner's active plan and
+                remaining listing credits.</figcaption>
             </figure>
-            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-chart.webp"
-                  alt="Mobile income versus expenses chart"></button>
-              <figcaption><b>Income vs expenses</b>Six-month trend and net profit, with orders by status.</figcaption>
-            </figure>
-            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-orders.webp"
-                  alt="Mobile orders list with payment progress"></button>
-              <figcaption><b>Orders</b>Order cards with delivery countdown and a payment progress bar.</figcaption>
-            </figure>
-            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-new-order.webp"
-                  alt="Mobile new order form with measurements"></button>
-              <figcaption><b>New order</b>Multi-item form with measurements in cm and live total, advance and remaining
-                balance.</figcaption>
-            </figure>
-            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-expenses.webp"
-                  alt="Mobile expenses page"></button>
-              <figcaption><b>Expenses</b>Spending totals and category filters on a phone.</figcaption>
-            </figure>
-            <figure><button type="button"><img loading="lazy" src="images/jilalu-m-site.webp"
-                  alt="Public tailoring website on a phone"></button>
-              <figcaption><b>Public website</b>Customer-facing site with design categories and a WhatsApp button.
-              </figcaption>
+            <figure><button type="button"><img loading="lazy" src="images/betgo-admin.webp"
+                  alt="BetGo admin dashboard with revenue, users and listings"></button>
+              <figcaption><b>Admin dashboard</b>Revenue, new users and new listings, with an attention panel for
+                payments stuck pending.</figcaption>
             </figure>
           </div>
         </article>
+
+
+
+
+
       </div>
     </section>
 
