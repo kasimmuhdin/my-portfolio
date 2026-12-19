@@ -15,7 +15,7 @@
   <meta name="robots" content="index, follow">
 
   <link rel="canonical" href="https://kasimmuhdinhireme.vercel.app/">
-
+  <link rel="icon" type="image/png" href="/logo.png">
   <!-- Google Search Console verification -->
   <meta name="google-site-verification" content="3TnMqceBUkd9_0jk72m_1DkTHw3fkhoXK86b4VXH-LY">
 
@@ -214,8 +214,22 @@
     }
 
     .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
       font: 800 1.1rem var(--head);
-      text-decoration: none
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .logo img {
+      height: 42px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .logo span {
+      white-space: nowrap;
     }
 
     .logo b {
@@ -790,7 +804,10 @@
 
   <header>
     <div class="wrap nav">
-      <a href="#" class="logo">Kasim Muhdin<b>.</b></a>
+      <a href="#" class="logo" aria-label="Kasim Muhdin - Home">
+        <img src="/logo.png" alt="Kasim Muhdin logo">
+        <span>Kasim Muhdin</span>
+      </a>
       <ul class="links">
         <li><a href="#services">Services</a></li>
         <li><a href="#projects">Projects</a></li>
